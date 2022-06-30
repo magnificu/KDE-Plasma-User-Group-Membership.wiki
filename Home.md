@@ -1,4 +1,4 @@
-This code is adding to KDE Plasma System Settings -> Users the capability to manage the current logged user group membership.
+This code is adding to KDE Plasma the capability to manage the current logged user group membership.
 
 [[https://github.com/magnificu/KDE-Plasma-User-Group-Membership/blob/main/Plasma-Users.png|alt=octocat]]
 
