@@ -1,4 +1,4 @@
-This application adds the ability to manage the membership of the user group currently logged into KDE Plasma.
+This application adds the ability to manage the user group membership currently logged into KDE Plasma.
 
 [[https://github.com/magnificu/KDE-Plasma-User-Group-Membership/blob/main/Plasma-Users.png|alt=octocat]]
 
