@@ -4,8 +4,9 @@ This code is adding to KDE Plasma System Settings -> Users the capability to man
 
 In order to compile it: 
 * clone the sources to your computer
-* open "plasma-users.pro" with Qt Creator and build it
+* open "plasma-users.pro" with Qt Creator
 * select cmake as compiler
+* build the project
 * enjoy
 
 Tested with:
